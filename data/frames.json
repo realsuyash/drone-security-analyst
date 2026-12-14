@@ -1,0 +1,490 @@
+[
+  {
+    "frame_id": "frame_001",
+    "timestamp": "2026-06-15T00:00:00",
+    "description": "Person in dark clothing standing near the main gate",
+    "detections": [
+      {
+        "object_type": "person",
+        "color": "dark",
+        "make_model": "unknown",
+        "zone": "main gate",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_002",
+    "timestamp": "2026-06-15T00:01:00",
+    "description": "Person in dark clothing pacing slowly at the main gate",
+    "detections": [
+      {
+        "object_type": "person",
+        "color": "dark",
+        "make_model": "unknown",
+        "zone": "main gate",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_003",
+    "timestamp": "2026-06-15T00:02:00",
+    "description": "Person in dark clothing lingering beside the main gate keypad",
+    "detections": [
+      {
+        "object_type": "person",
+        "color": "dark",
+        "make_model": "unknown",
+        "zone": "main gate",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_004",
+    "timestamp": "2026-06-15T00:04:00",
+    "description": "Person in dark clothing still waiting near the main gate",
+    "detections": [
+      {
+        "object_type": "person",
+        "color": "dark",
+        "make_model": "unknown",
+        "zone": "main gate",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_005",
+    "timestamp": "2026-06-15T00:07:00",
+    "description": "Person in dark clothing crouching near the main gate post",
+    "detections": [
+      {
+        "object_type": "person",
+        "color": "dark",
+        "make_model": "unknown",
+        "zone": "main gate",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_006",
+    "timestamp": "2026-06-15T00:10:00",
+    "description": "Person in dark clothing walking slowly along the main gate",
+    "detections": [
+      {
+        "object_type": "person",
+        "color": "dark",
+        "make_model": "unknown",
+        "zone": "main gate",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_007",
+    "timestamp": "2026-06-15T00:45:00",
+    "description": "Night patrol over driveway, area clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_008",
+    "timestamp": "2026-06-15T01:15:00",
+    "description": "Night patrol over garage, doors secured and clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_009",
+    "timestamp": "2026-06-15T01:45:00",
+    "description": "Night patrol along perimeter fence, no movement detected",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_010",
+    "timestamp": "2026-06-15T02:15:00",
+    "description": "Night patrol over backyard lawn, area quiet",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_011",
+    "timestamp": "2026-06-15T02:45:00",
+    "description": "Night patrol checking main gate, gate closed and clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_012",
+    "timestamp": "2026-06-15T03:00:00",
+    "description": "Unknown white van parked alongside the perimeter fence",
+    "detections": [
+      {
+        "object_type": "van",
+        "color": "white",
+        "make_model": "unknown",
+        "zone": "perimeter fence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_013",
+    "timestamp": "2026-06-15T03:02:00",
+    "description": "Unknown white van idling near the perimeter fence",
+    "detections": [
+      {
+        "object_type": "van",
+        "color": "white",
+        "make_model": "unknown",
+        "zone": "perimeter fence",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_014",
+    "timestamp": "2026-06-15T03:30:00",
+    "description": "Perimeter fence clear after unknown vehicle departure",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_015",
+    "timestamp": "2026-06-15T04:00:00",
+    "description": "Night patrol over backyard, no activity",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_016",
+    "timestamp": "2026-06-15T04:30:00",
+    "description": "Night patrol over driveway, empty pavement",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_017",
+    "timestamp": "2026-06-15T05:00:00",
+    "description": "Early dawn patrol at main gate, road clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_018",
+    "timestamp": "2026-06-15T05:30:00",
+    "description": "Early dawn patrol returning to dock near garage",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_019",
+    "timestamp": "2026-06-15T06:00:00",
+    "description": "Morning patrol along perimeter fence after battery recharge",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_020",
+    "timestamp": "2026-06-15T06:30:00",
+    "description": "Morning patrol over backyard garden, area clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_021",
+    "timestamp": "2026-06-15T07:00:00",
+    "description": "Morning patrol over driveway, no vehicles present",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_022",
+    "timestamp": "2026-06-15T07:30:00",
+    "description": "Morning patrol at main gate, gate closed",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_023",
+    "timestamp": "2026-06-15T08:00:00",
+    "description": "Blue Ford F150 pickup truck entering through the main gate",
+    "detections": [
+      {
+        "object_type": "truck",
+        "color": "blue",
+        "make_model": "Ford F150",
+        "zone": "main gate",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_024",
+    "timestamp": "2026-06-15T08:02:00",
+    "description": "Blue Ford F150 pickup truck driving up the driveway",
+    "detections": [
+      {
+        "object_type": "truck",
+        "color": "blue",
+        "make_model": "Ford F150",
+        "zone": "driveway",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_025",
+    "timestamp": "2026-06-15T08:05:00",
+    "description": "Blue Ford F150 pickup truck parked in front of the garage",
+    "detections": [
+      {
+        "object_type": "truck",
+        "color": "blue",
+        "make_model": "Ford F150",
+        "zone": "garage",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_026",
+    "timestamp": "2026-06-15T08:30:00",
+    "description": "Morning patrol over backyard, clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_027",
+    "timestamp": "2026-06-15T09:00:00",
+    "description": "Morning patrol along north perimeter fence, clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_028",
+    "timestamp": "2026-06-15T09:30:00",
+    "description": "Morning patrol over main gate, area clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_029",
+    "timestamp": "2026-06-15T10:00:00",
+    "description": "Mid-morning patrol over driveway, vehicle gone",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_030",
+    "timestamp": "2026-06-15T10:30:00",
+    "description": "Mid-morning patrol over backyard patio, clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_031",
+    "timestamp": "2026-06-15T11:00:00",
+    "description": "Mid-morning patrol along east perimeter fence, clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_032",
+    "timestamp": "2026-06-15T11:30:00",
+    "description": "Late morning patrol checking garage bay, clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_033",
+    "timestamp": "2026-06-15T12:00:00",
+    "description": "Noon patrol over main gate after midday battery swap",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_034",
+    "timestamp": "2026-06-15T12:15:00",
+    "description": "Delivery person in brown uniform dropping a package at the front door",
+    "detections": [
+      {
+        "object_type": "person",
+        "color": "brown",
+        "make_model": "delivery courier",
+        "zone": "front door",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_035",
+    "timestamp": "2026-06-15T12:45:00",
+    "description": "Early afternoon patrol over driveway, package left at porch",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_036",
+    "timestamp": "2026-06-15T13:15:00",
+    "description": "Early afternoon patrol over backyard, clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_037",
+    "timestamp": "2026-06-15T13:45:00",
+    "description": "Afternoon patrol along perimeter fence, clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_038",
+    "timestamp": "2026-06-15T14:00:00",
+    "description": "Single passerby person spotted briefly outside the main gate",
+    "detections": [
+      {
+        "object_type": "person",
+        "color": "gray",
+        "make_model": "passerby",
+        "zone": "main gate",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_039",
+    "timestamp": "2026-06-15T14:30:00",
+    "description": "Afternoon patrol over garage roof, area clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_040",
+    "timestamp": "2026-06-15T15:00:00",
+    "description": "Afternoon patrol over backyard, clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_041",
+    "timestamp": "2026-06-15T15:30:00",
+    "description": "Afternoon patrol along south perimeter fence, clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_042",
+    "timestamp": "2026-06-15T16:00:00",
+    "description": "Blue Ford F150 pickup truck returning through the main gate",
+    "detections": [
+      {
+        "object_type": "truck",
+        "color": "blue",
+        "make_model": "Ford F150",
+        "zone": "main gate",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_043",
+    "timestamp": "2026-06-15T16:02:00",
+    "description": "Blue Ford F150 pickup truck moving up the driveway",
+    "detections": [
+      {
+        "object_type": "truck",
+        "color": "blue",
+        "make_model": "Ford F150",
+        "zone": "driveway",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_044",
+    "timestamp": "2026-06-15T16:05:00",
+    "description": "Blue Ford F150 pickup truck parked at the garage",
+    "detections": [
+      {
+        "object_type": "truck",
+        "color": "blue",
+        "make_model": "Ford F150",
+        "zone": "garage",
+        "count": 1
+      }
+    ]
+  },
+  {
+    "frame_id": "frame_045",
+    "timestamp": "2026-06-15T16:30:00",
+    "description": "Late afternoon patrol over backyard, clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_046",
+    "timestamp": "2026-06-15T17:00:00",
+    "description": "Late afternoon patrol along perimeter fence, clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_047",
+    "timestamp": "2026-06-15T17:30:00",
+    "description": "Early evening patrol over driveway, clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_048",
+    "timestamp": "2026-06-15T18:00:00",
+    "description": "Dusk patrol at main gate, lights turning on",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_049",
+    "timestamp": "2026-06-15T18:30:00",
+    "description": "Dusk perimeter sweep while battery drops below safe threshold",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_050",
+    "timestamp": "2026-06-15T18:45:00",
+    "description": "Drone returning over driveway on critically low battery",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_051",
+    "timestamp": "2026-06-15T19:15:00",
+    "description": "Evening patrol launch from garage charging dock",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_052",
+    "timestamp": "2026-06-15T19:45:00",
+    "description": "Evening patrol over backyard, area clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_053",
+    "timestamp": "2026-06-15T20:00:00",
+    "description": "Evening patrol along perimeter fence, normal flight",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_054",
+    "timestamp": "2026-06-15T20:15:00",
+    "description": "Evening patrol over backyard experiencing abnormal altitude climb",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_055",
+    "timestamp": "2026-06-15T20:30:00",
+    "description": "Evening patrol over backyard after altitude stabilization",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_056",
+    "timestamp": "2026-06-15T21:00:00",
+    "description": "Nightfall patrol over driveway, area clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_057",
+    "timestamp": "2026-06-15T21:30:00",
+    "description": "Nightfall patrol at main gate, gate locked",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_058",
+    "timestamp": "2026-06-15T22:15:00",
+    "description": "Night patrol along perimeter fence, all clear",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_059",
+    "timestamp": "2026-06-15T23:00:00",
+    "description": "Late night patrol over garage, quiet",
+    "detections": []
+  },
+  {
+    "frame_id": "frame_060",
+    "timestamp": "2026-06-15T23:45:00",
+    "description": "Final night patrol at main gate, property secure",
+    "detections": []
+  }
+]

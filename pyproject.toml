@@ -1,0 +1,9 @@
+[project]
+name = "drone-security-analyst"
+version = "0.1.0"
+description = "Prototype Drone Security Analyst Agent with SQLite FTS5 and Streamlit dashboard"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

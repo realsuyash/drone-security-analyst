@@ -1,0 +1,482 @@
+[
+  {
+    "frame_id": "frame_001",
+    "timestamp": "2026-06-15T00:00:00",
+    "zone": "main gate",
+    "altitude_m": 28.0,
+    "battery_pct": 92.0,
+    "speed": 1.2
+  },
+  {
+    "frame_id": "frame_002",
+    "timestamp": "2026-06-15T00:01:00",
+    "zone": "main gate",
+    "altitude_m": 28.2,
+    "battery_pct": 91.0,
+    "speed": 0.8
+  },
+  {
+    "frame_id": "frame_003",
+    "timestamp": "2026-06-15T00:02:00",
+    "zone": "main gate",
+    "altitude_m": 27.8,
+    "battery_pct": 90.0,
+    "speed": 0.6
+  },
+  {
+    "frame_id": "frame_004",
+    "timestamp": "2026-06-15T00:04:00",
+    "zone": "main gate",
+    "altitude_m": 28.0,
+    "battery_pct": 89.0,
+    "speed": 0.5
+  },
+  {
+    "frame_id": "frame_005",
+    "timestamp": "2026-06-15T00:07:00",
+    "zone": "main gate",
+    "altitude_m": 27.5,
+    "battery_pct": 87.5,
+    "speed": 0.5
+  },
+  {
+    "frame_id": "frame_006",
+    "timestamp": "2026-06-15T00:10:00",
+    "zone": "main gate",
+    "altitude_m": 28.1,
+    "battery_pct": 86.0,
+    "speed": 1.1
+  },
+  {
+    "frame_id": "frame_007",
+    "timestamp": "2026-06-15T00:45:00",
+    "zone": "driveway",
+    "altitude_m": 30.0,
+    "battery_pct": 81.0,
+    "speed": 4.5
+  },
+  {
+    "frame_id": "frame_008",
+    "timestamp": "2026-06-15T01:15:00",
+    "zone": "garage",
+    "altitude_m": 29.0,
+    "battery_pct": 76.0,
+    "speed": 4.2
+  },
+  {
+    "frame_id": "frame_009",
+    "timestamp": "2026-06-15T01:45:00",
+    "zone": "perimeter fence",
+    "altitude_m": 31.0,
+    "battery_pct": 71.0,
+    "speed": 5.0
+  },
+  {
+    "frame_id": "frame_010",
+    "timestamp": "2026-06-15T02:15:00",
+    "zone": "backyard",
+    "altitude_m": 30.5,
+    "battery_pct": 66.0,
+    "speed": 4.8
+  },
+  {
+    "frame_id": "frame_011",
+    "timestamp": "2026-06-15T02:45:00",
+    "zone": "main gate",
+    "altitude_m": 29.5,
+    "battery_pct": 61.0,
+    "speed": 4.4
+  },
+  {
+    "frame_id": "frame_012",
+    "timestamp": "2026-06-15T03:00:00",
+    "zone": "perimeter fence",
+    "altitude_m": 26.5,
+    "battery_pct": 58.0,
+    "speed": 1.4
+  },
+  {
+    "frame_id": "frame_013",
+    "timestamp": "2026-06-15T03:02:00",
+    "zone": "perimeter fence",
+    "altitude_m": 26.0,
+    "battery_pct": 57.0,
+    "speed": 0.9
+  },
+  {
+    "frame_id": "frame_014",
+    "timestamp": "2026-06-15T03:30:00",
+    "zone": "perimeter fence",
+    "altitude_m": 30.0,
+    "battery_pct": 53.0,
+    "speed": 4.6
+  },
+  {
+    "frame_id": "frame_015",
+    "timestamp": "2026-06-15T04:00:00",
+    "zone": "backyard",
+    "altitude_m": 31.0,
+    "battery_pct": 48.0,
+    "speed": 4.5
+  },
+  {
+    "frame_id": "frame_016",
+    "timestamp": "2026-06-15T04:30:00",
+    "zone": "driveway",
+    "altitude_m": 29.5,
+    "battery_pct": 43.0,
+    "speed": 4.2
+  },
+  {
+    "frame_id": "frame_017",
+    "timestamp": "2026-06-15T05:00:00",
+    "zone": "main gate",
+    "altitude_m": 29.0,
+    "battery_pct": 38.0,
+    "speed": 4.0
+  },
+  {
+    "frame_id": "frame_018",
+    "timestamp": "2026-06-15T05:30:00",
+    "zone": "garage",
+    "altitude_m": 25.0,
+    "battery_pct": 33.0,
+    "speed": 2.5
+  },
+  {
+    "frame_id": "frame_019",
+    "timestamp": "2026-06-15T06:00:00",
+    "zone": "perimeter fence",
+    "altitude_m": 30.0,
+    "battery_pct": 96.0,
+    "speed": 4.8
+  },
+  {
+    "frame_id": "frame_020",
+    "timestamp": "2026-06-15T06:30:00",
+    "zone": "backyard",
+    "altitude_m": 31.5,
+    "battery_pct": 91.0,
+    "speed": 4.6
+  },
+  {
+    "frame_id": "frame_021",
+    "timestamp": "2026-06-15T07:00:00",
+    "zone": "driveway",
+    "altitude_m": 29.5,
+    "battery_pct": 86.0,
+    "speed": 4.3
+  },
+  {
+    "frame_id": "frame_022",
+    "timestamp": "2026-06-15T07:30:00",
+    "zone": "main gate",
+    "altitude_m": 29.0,
+    "battery_pct": 81.0,
+    "speed": 4.1
+  },
+  {
+    "frame_id": "frame_023",
+    "timestamp": "2026-06-15T08:00:00",
+    "zone": "main gate",
+    "altitude_m": 28.0,
+    "battery_pct": 78.0,
+    "speed": 2.2
+  },
+  {
+    "frame_id": "frame_024",
+    "timestamp": "2026-06-15T08:02:00",
+    "zone": "driveway",
+    "altitude_m": 27.5,
+    "battery_pct": 77.0,
+    "speed": 2.8
+  },
+  {
+    "frame_id": "frame_025",
+    "timestamp": "2026-06-15T08:05:00",
+    "zone": "garage",
+    "altitude_m": 26.5,
+    "battery_pct": 76.0,
+    "speed": 1.2
+  },
+  {
+    "frame_id": "frame_026",
+    "timestamp": "2026-06-15T08:30:00",
+    "zone": "backyard",
+    "altitude_m": 30.0,
+    "battery_pct": 71.0,
+    "speed": 4.5
+  },
+  {
+    "frame_id": "frame_027",
+    "timestamp": "2026-06-15T09:00:00",
+    "zone": "perimeter fence",
+    "altitude_m": 31.0,
+    "battery_pct": 66.0,
+    "speed": 5.0
+  },
+  {
+    "frame_id": "frame_028",
+    "timestamp": "2026-06-15T09:30:00",
+    "zone": "main gate",
+    "altitude_m": 29.0,
+    "battery_pct": 61.0,
+    "speed": 4.4
+  },
+  {
+    "frame_id": "frame_029",
+    "timestamp": "2026-06-15T10:00:00",
+    "zone": "driveway",
+    "altitude_m": 28.5,
+    "battery_pct": 56.0,
+    "speed": 4.3
+  },
+  {
+    "frame_id": "frame_030",
+    "timestamp": "2026-06-15T10:30:00",
+    "zone": "backyard",
+    "altitude_m": 30.0,
+    "battery_pct": 51.0,
+    "speed": 4.6
+  },
+  {
+    "frame_id": "frame_031",
+    "timestamp": "2026-06-15T11:00:00",
+    "zone": "perimeter fence",
+    "altitude_m": 31.5,
+    "battery_pct": 46.0,
+    "speed": 5.1
+  },
+  {
+    "frame_id": "frame_032",
+    "timestamp": "2026-06-15T11:30:00",
+    "zone": "garage",
+    "altitude_m": 27.0,
+    "battery_pct": 41.0,
+    "speed": 3.0
+  },
+  {
+    "frame_id": "frame_033",
+    "timestamp": "2026-06-15T12:00:00",
+    "zone": "main gate",
+    "altitude_m": 29.5,
+    "battery_pct": 95.0,
+    "speed": 4.5
+  },
+  {
+    "frame_id": "frame_034",
+    "timestamp": "2026-06-15T12:15:00",
+    "zone": "front door",
+    "altitude_m": 26.0,
+    "battery_pct": 92.0,
+    "speed": 1.5
+  },
+  {
+    "frame_id": "frame_035",
+    "timestamp": "2026-06-15T12:45:00",
+    "zone": "driveway",
+    "altitude_m": 29.0,
+    "battery_pct": 87.0,
+    "speed": 4.4
+  },
+  {
+    "frame_id": "frame_036",
+    "timestamp": "2026-06-15T13:15:00",
+    "zone": "backyard",
+    "altitude_m": 31.0,
+    "battery_pct": 82.0,
+    "speed": 4.7
+  },
+  {
+    "frame_id": "frame_037",
+    "timestamp": "2026-06-15T13:45:00",
+    "zone": "perimeter fence",
+    "altitude_m": 32.0,
+    "battery_pct": 77.0,
+    "speed": 5.2
+  },
+  {
+    "frame_id": "frame_038",
+    "timestamp": "2026-06-15T14:00:00",
+    "zone": "main gate",
+    "altitude_m": 28.5,
+    "battery_pct": 74.0,
+    "speed": 2.0
+  },
+  {
+    "frame_id": "frame_039",
+    "timestamp": "2026-06-15T14:30:00",
+    "zone": "garage",
+    "altitude_m": 28.0,
+    "battery_pct": 69.0,
+    "speed": 4.1
+  },
+  {
+    "frame_id": "frame_040",
+    "timestamp": "2026-06-15T15:00:00",
+    "zone": "backyard",
+    "altitude_m": 30.5,
+    "battery_pct": 64.0,
+    "speed": 4.6
+  },
+  {
+    "frame_id": "frame_041",
+    "timestamp": "2026-06-15T15:30:00",
+    "zone": "perimeter fence",
+    "altitude_m": 31.0,
+    "battery_pct": 59.0,
+    "speed": 5.0
+  },
+  {
+    "frame_id": "frame_042",
+    "timestamp": "2026-06-15T16:00:00",
+    "zone": "main gate",
+    "altitude_m": 28.0,
+    "battery_pct": 55.0,
+    "speed": 2.3
+  },
+  {
+    "frame_id": "frame_043",
+    "timestamp": "2026-06-15T16:02:00",
+    "zone": "driveway",
+    "altitude_m": 27.5,
+    "battery_pct": 54.0,
+    "speed": 2.6
+  },
+  {
+    "frame_id": "frame_044",
+    "timestamp": "2026-06-15T16:05:00",
+    "zone": "garage",
+    "altitude_m": 26.5,
+    "battery_pct": 53.0,
+    "speed": 1.1
+  },
+  {
+    "frame_id": "frame_045",
+    "timestamp": "2026-06-15T16:30:00",
+    "zone": "backyard",
+    "altitude_m": 30.0,
+    "battery_pct": 46.0,
+    "speed": 4.8
+  },
+  {
+    "frame_id": "frame_046",
+    "timestamp": "2026-06-15T17:00:00",
+    "zone": "perimeter fence",
+    "altitude_m": 31.5,
+    "battery_pct": 39.0,
+    "speed": 5.2
+  },
+  {
+    "frame_id": "frame_047",
+    "timestamp": "2026-06-15T17:30:00",
+    "zone": "driveway",
+    "altitude_m": 29.0,
+    "battery_pct": 32.0,
+    "speed": 4.4
+  },
+  {
+    "frame_id": "frame_048",
+    "timestamp": "2026-06-15T18:00:00",
+    "zone": "main gate",
+    "altitude_m": 28.5,
+    "battery_pct": 25.0,
+    "speed": 4.2
+  },
+  {
+    "frame_id": "frame_049",
+    "timestamp": "2026-06-15T18:30:00",
+    "zone": "perimeter fence",
+    "altitude_m": 30.0,
+    "battery_pct": 18.5,
+    "speed": 4.9
+  },
+  {
+    "frame_id": "frame_050",
+    "timestamp": "2026-06-15T18:45:00",
+    "zone": "driveway",
+    "altitude_m": 26.0,
+    "battery_pct": 16.0,
+    "speed": 5.5
+  },
+  {
+    "frame_id": "frame_051",
+    "timestamp": "2026-06-15T19:15:00",
+    "zone": "garage",
+    "altitude_m": 26.5,
+    "battery_pct": 95.0,
+    "speed": 3.2
+  },
+  {
+    "frame_id": "frame_052",
+    "timestamp": "2026-06-15T19:45:00",
+    "zone": "backyard",
+    "altitude_m": 30.0,
+    "battery_pct": 90.0,
+    "speed": 4.5
+  },
+  {
+    "frame_id": "frame_053",
+    "timestamp": "2026-06-15T20:00:00",
+    "zone": "perimeter fence",
+    "altitude_m": 30.5,
+    "battery_pct": 86.0,
+    "speed": 4.6
+  },
+  {
+    "frame_id": "frame_054",
+    "timestamp": "2026-06-15T20:15:00",
+    "zone": "backyard",
+    "altitude_m": 68.5,
+    "battery_pct": 81.0,
+    "speed": 6.4
+  },
+  {
+    "frame_id": "frame_055",
+    "timestamp": "2026-06-15T20:30:00",
+    "zone": "backyard",
+    "altitude_m": 31.0,
+    "battery_pct": 77.0,
+    "speed": 3.8
+  },
+  {
+    "frame_id": "frame_056",
+    "timestamp": "2026-06-15T21:00:00",
+    "zone": "driveway",
+    "altitude_m": 29.5,
+    "battery_pct": 73.0,
+    "speed": 4.2
+  },
+  {
+    "frame_id": "frame_057",
+    "timestamp": "2026-06-15T21:30:00",
+    "zone": "main gate",
+    "altitude_m": 28.5,
+    "battery_pct": 69.0,
+    "speed": 4.0
+  },
+  {
+    "frame_id": "frame_058",
+    "timestamp": "2026-06-15T22:15:00",
+    "zone": "perimeter fence",
+    "altitude_m": 30.5,
+    "battery_pct": 64.0,
+    "speed": 4.7
+  },
+  {
+    "frame_id": "frame_059",
+    "timestamp": "2026-06-15T23:00:00",
+    "zone": "garage",
+    "altitude_m": 29.0,
+    "battery_pct": 59.0,
+    "speed": 4.1
+  },
+  {
+    "frame_id": "frame_060",
+    "timestamp": "2026-06-15T23:45:00",
+    "zone": "main gate",
+    "altitude_m": 28.5,
+    "battery_pct": 54.0,
+    "speed": 4.0
+  }
+]
